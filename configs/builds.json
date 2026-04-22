@@ -160,6 +160,21 @@
 			]
 		},
 		{
+			"chip_variant": "esp32_nimble",
+			"target": "esp32",
+			"features":["qio_ram"],
+			"idf_libs":["qio","80m"],
+			"bootloaders":[
+				["qio","80m"],
+				["dio","80m"],
+				["qio","40m"],
+				["dio","40m"]
+			],
+			"mem_variants":[
+				["dio","80m"]
+			]
+		},
+		{
 			"target": "esp32",
 			"features":["qio_ram"],
 			"idf_libs":["qio","80m"],
